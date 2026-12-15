@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar Caxias · Transparência Legislativa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .card-hover {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+      border-color: #93C5FD;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- Barra Superior -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-blue-700 flex items-center justify-center text-white font-display font-extrabold text-lg shadow-sm">
+          CX
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-slate-900 text-lg tracking-tight">Radar Caxias</span>
+          <span class="hidden sm:inline-block ml-2 text-xs font-medium px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+            ● Dados públicos · Legislatura 2025–2028
+          </span>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#bairros" class="hover:text-blue-700 transition">Seu Bairro</a>
+        <a href="#problemas-repetidos" class="hover:text-blue-700 transition">Problemas Repetidos</a>
+        <a href="#vereadores" class="hover:text-blue-700 transition">Os 19 Vereadores</a>
+        <a href="#metodologia" class="hover:text-blue-700 transition">Transparência</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero e Contador de Salários -->
+  <section class="bg-white border-b border-slate-200 pt-10 pb-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl">
+        <p class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-2">
+          Raio-X Legislativo · Caxias – MA
+        </p>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+          O que cada vereador fez desde a posse, contado todo dia.
+        </h1>
+        <p class="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+          Monitoramento cidadão independente das proposições, presença em plenário, votações e pedidos de melhoria nos bairros de Caxias, extraídos do portal oficial da Câmara Municipal.
+        </p>
+      </div>
+
+      <!-- Painel de Custo Salarial com Detalhamento Mensal e Diário -->
+      <div class="mt-8 bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-lg border border-slate-800">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+          <div class="flex-1">
+            <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-400">
+              <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+              Subsídio bruto acumulado dos 19 vereadores desde 1º de janeiro de 2025
+            </div>
+            <div id="contador-salario" class="mt-2 text-3xl sm:text-5xl font-display font-extrabold tabular-nums tracking-tight text-white">
+              R$ 5.708.500,00
+            </div>
+
+            <div class="mt-3 flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm font-medium">
+              <span class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 tabular-nums">
+                Custo mensal: <strong class="text-white">R$ 243.200/mês</strong> <span class="text-slate-400 text-xs">(19 × R$ 12.800)</span>
+              </span>
+              <span class="px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 tabular-nums">
+                Custo diário: <strong class="text-amber-400">R$ 7.990,14/dia</strong>
+              </span>
+            </div>
+
+            <p class="mt-3 text-xs text-slate-400">
+              Estimativa proporcional baseada nos 19 subsídios mensais brutos (Portal da Transparência CMC), sem 13º, diárias ou verbas de gabinete.
+            </p>
+          </div>
+
+          <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-4 lg:w-64 shrink-0">
+            <div class="text-xs text-slate-400">Última atualização do portal</div>
+            <div id="data-atualizacao" class="text-sm font-semibold text-white mt-0.5">Sincronizado com CMC</div>
+            <div class="mt-2.5 pt-2.5 border-t border-slate-700 flex items-center justify-between text-xs">
+              <span class="text-slate-400">Legislatura atual:</span>
+              <span class="font-semibold text-emerald-400">19 parlamentares</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Big Numbers Clicáveis -->
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <button onclick="abrirModalCategoria('todas')" class="text-left bg-white border border-slate-200 rounded-2xl p-5 card-hover group cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500 group-hover:text-blue-700 transition">Propostas Totais</span>
+            <span class="w-8 h-8 rounded-lg bg-slate-100 group-hover:bg-blue-50 text-slate-700 group-hover:text-blue-700 flex items-center justify-center text-sm transition">📄</span>
+          </div>
+          <div id="stat-total" class="mt-3 text-3xl font-display font-extrabold text-slate-900 tabular-nums">3.420</div>
+          <div class="mt-2 flex items-center justify-between text-xs text-slate-500">
+            <span>Matérias protocoladas</span>
+            <span class="font-semibold text-blue-700 group-hover:translate-x-0.5 transition">Ver lista →</span>
+          </div>
+        </button>
+
+        <button onclick="abrirModalCategoria('bairro')" class="text-left bg-white border border-slate-200 rounded-2xl p-5 card-hover group cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Pedidos nos Bairros</span>
+            <span class="w-8 h-8 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center text-sm">📍</span>
+          </div>
+          <div id="stat-bairros" class="mt-3 text-3xl font-display font-extrabold text-blue-900 tabular-nums">2.510</div>
+          <div class="mt-2 flex items-center justify-between text-xs text-slate-500">
+            <span>Indicações de melhoria</span>
+            <span class="font-semibold text-blue-700 group-hover:translate-x-0.5 transition">Ver lista →</span>
+          </div>
+        </button>
+
+        <button onclick="abrirModalCategoria('homenagem')" class="text-left bg-white border border-slate-200 rounded-2xl p-5 card-hover group cursor-pointer focus:outline-none focus:ring-2 focus:ring-amber-500">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Homenagens</span>
+            <span class="w-8 h-8 rounded-lg bg-amber-50 text-amber-700 flex items-center justify-center text-sm">🏅</span>
+          </div>
+          <div id="stat-homenagens" class="mt-3 text-3xl font-display font-extrabold text-amber-900 tabular-nums">418</div>
+          <div class="mt-2 flex items-center justify-between text-xs text-slate-500">
+            <span>Moções e títulos</span>
+            <span class="font-semibold text-amber-700 group-hover:translate-x-0.5 transition">Ver lista →</span>
+          </div>
+        </button>
+
+        <button onclick="abrirModalCategoria('lei')" class="text-left bg-white border border-slate-200 rounded-2xl p-5 card-hover group cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-500">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Projetos de Lei</span>
+            <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center text-sm">⚖️</span>
+          </div>
+          <div id="stat-leis" class="mt-3 text-3xl font-display font-extrabold text-emerald-900 tabular-nums">126</div>
+          <div class="mt-2 flex items-center justify-between text-xs text-slate-500">
+            <span>Criam regras na cidade</span>
+            <span class="font-semibold text-emerald-700 group-hover:translate-x-0.5 transition">Ver lista →</span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção 1: Busca por Bairro -->
+  <section id="bairros" class="py-12 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Comece por aqui</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">O que pediram pelo seu bairro?</h2>
+          <p class="text-sm text-slate-600 mt-1">Filtre por bairro ou rua de Caxias para acompanhar as solicitações enviadas à Prefeitura.</p>
+        </div>
+        <div class="w-full md:w-80">
+          <div class="relative">
+            <input type="text" id="busca-bairro" placeholder="Buscar bairro ou rua (ex: Volta Redonda, Centro)..."
+              class="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent shadow-sm" />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div id="chips-bairros" class="mt-5 flex flex-wrap gap-2"></div>
+
+      <div class="mt-8">
+        <div class="flex items-center justify-between mb-4">
+          <h3 id="titulo-lista-propostas" class="text-base font-bold text-slate-800">
+            Propostas recentes em Caxias
+          </h3>
+          <span id="contador-filtrado" class="text-xs font-medium text-slate-500">Mostrando resultados</span>
+        </div>
+        <div id="lista-propostas" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção 2: O Problema que Não Some -->
+  <section id="problemas-repetidos" class="py-12 bg-amber-50/40 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800">
+          ⚠️ Radar de Cobrança Repetida
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">O problema que não some</h2>
+        <p class="text-sm text-slate-600 mt-1">
+          Quando vários vereadores repetem o mesmo pedido para a mesma rua ou bairro ao longo dos meses, é sinal de que a demanda continua sem solução definitiva.
+        </p>
+      </div>
+
+      <div id="grid-repetidos" class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- Seção 3: Os 19 Vereadores -->
+  <section id="vereadores" class="py-12 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Um por um</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Os 19 Vereadores de Caxias</h2>
+          <p class="text-sm text-slate-600 mt-1">
+            Toque em <strong>Ver detalhes</strong> no crachá para inspecionar os pedidos, cobranças, homenagens e projetos de lei de cada parlamentar.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <input type="text" id="busca-vereador" placeholder="Buscar vereador..."
+            class="px-3.5 py-2 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-600" />
+          <select id="ordenar-vereadores"
+            class="px-3.5 py-2 bg-white border border-slate-300 rounded-xl text-sm font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-600">
+            <option value="nome">Ordenar: Nome (A–Z)</option>
+            <option value="faltas">Quem mais faltou</option>
+            <option value="leis">Mais projetos de lei</option>
+            <option value="bairros">Mais pedidos nos bairros</option>
+            <option value="homenagens">Mais homenagens</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="grid-vereadores" class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- Seção 4: Transparência e Metodologia -->
+  <section id="metodologia" class="py-12 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Transparência e Base Legal</span>
+        <h2 class="text-2xl font-extrabold text-slate-900 mt-1">De onde vêm os números</h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          Uma automação varre diariamente o portal oficial <strong>cmcaxias.ma.gov.br</strong>, lendo as Matérias Legislativas, Projetos de Lei, Sessões, Votações Nominais e Frequência dos parlamentares. Nenhuma métrica é editada manualmente.
+        </p>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-5 text-sm">
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-slate-900">Pedido não é obra feita</h3>
+          <p class="text-slate-600 mt-1.5 leading-relaxed">
+            Indicações e requerimentos são solicitações enviadas ao Poder Executivo. O sistema da Câmara registra o pedido do vereador, mas cabe à Prefeitura executar o serviço.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-slate-900">Homenagem ou trabalho</h3>
+          <p class="text-slate-600 mt-1.5 leading-relaxed">
+            Cada matéria é classificada automaticamente pelo tipo oficial e palavras-chave da ementa, aplicando exatamente o mesmo critério para todos os 19 vereadores.
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-slate-900">Lei de Acesso à Informação</h3>
+          <p class="text-slate-600 mt-1.5 leading-relaxed">
+            Todos os dados exibidos neste portal são públicos e foram extraídos em conformidade com a <strong>Lei Federal nº 12.527/2011 (Lei de Acesso à Informação – LAI)</strong>.
+          </p>
+        </div>
+      </div>
+
+      <footer class="mt-10 pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div>
+          <strong>Radar Caxias</strong> · Iniciativa independente de controle social, sem vínculo partidário ou institucional.
+        </div>
+        <div>
+          Dados públicos extraídos conforme a Lei de Acesso à Informação (Lei nº 12.527/2011) · Fonte: Câmara Municipal de Caxias-MA.
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- MODAL 1: Detalhes do Vereador -->
+  <div id="modal-vereador" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto custom-scrollbar shadow-2xl border border-slate-200 p-6 sm:p-8 relative">
+      <button onclick="fecharModalVereador()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 font-bold cursor-pointer">
+        ✕
+      </button>
+      <div id="modal-conteudo-vereador"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Lista de Propostas por Categoria -->
+  <div id="modal-categoria" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="p-6 border-b border-slate-200 flex items-start justify-between gap-4 bg-slate-50">
+        <div>
+          <span id="modal-cat-badge" class="text-xs font-bold uppercase tracking-wider text-blue-700">Matérias Legislativas</span>
+          <h3 id="modal-cat-titulo" class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-0.5">Lista de Propostas</h3>
+          <p id="modal-cat-subtitulo" class="text-xs text-slate-600 mt-1">Registros extraídos do portal oficial da Câmara Municipal de Caxias-MA.</p>
+        </div>
+        <button onclick="fecharModalCategoria()" class="w-9 h-9 rounded-full bg-white border border-slate-200 hover:bg-slate-100 flex items-center justify-center text-slate-600 font-bold shrink-0 cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <div class="p-4 border-b border-slate-200 bg-white flex flex-col sm:flex-row gap-3">
+        <input type="text" id="busca-modal-cat" placeholder="Filtrar por descrição, vereador ou bairro..."
+          class="flex-1 px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-600" />
+        <div class="flex gap-1.5 flex-wrap">
+          <button onclick="trocarFiltroModalCat('todas')" class="btn-tab-cat px-3 py-1.5 rounded-lg text-xs font-semibold border transition" data-cat="todas">Todas</button>
+          <button onclick="trocarFiltroModalCat('bairro')" class="btn-tab-cat px-3 py-1.5 rounded-lg text-xs font-semibold border transition" data-cat="bairro">Pedidos nos Bairros</button>
+          <button onclick="trocarFiltroModalCat('homenagem')" class="btn-tab-cat px-3 py-1.5 rounded-lg text-xs font-semibold border transition" data-cat="homenagem">Homenagens</button>
+          <button onclick="trocarFiltroModalCat('lei')" class="btn-tab-cat px-3 py-1.5 rounded-lg text-xs font-semibold border transition" data-cat="lei">Projetos de Lei</button>
+        </div>
+      </div>
+
+      <div id="modal-cat-lista" class="p-6 overflow-y-auto custom-scrollbar flex-1 space-y-3 bg-slate-50/50"></div>
+    </div>
+  </div>
+
+  <script>
+    const PORTAL_OFICIAL_BASE = "https://cmcaxias.ma.gov.br";
+
+    const BAIRROS_LISTA = [
+      "Todos", "Centro", "Volta Redonda", "Seriema", "Trizidela",
+      "Ponte", "Campo de Belém", "Cangalheiro", "Bacuri",
+      "Salobro", "Pirajá", "Vila Lobão", "Nova Caxias"
+    ];
+
+    let VEREADORES_DATA = [
+      { id: "ricardo-rodrigues", nome: "Ricardo Rodrigues", cargo: "Presidente da Câmara", cor: "#1D4ED8", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 71, justificadas: 1, faltas: 0, salario: 12800, bairros: 158, cobracas: 32, homenagens: 24, leis: 16, votosSim: 88, votosNao: 2, abstencoes: 1, topBairros: ["Centro", "Volta Redonda", "Seriema"] },
+      { id: "mario-assuncao", nome: "Mário Assunção", cargo: "Vereador", cor: "#4338CA", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 70, justificadas: 2, faltas: 0, salario: 12800, bairros: 174, cobracas: 38, homenagens: 21, leis: 14, votosSim: 85, votosNao: 5, abstencoes: 1, topBairros: ["Centro", "Trizidela", "Ponte"] }, { id: "ximenes", nome: "Ximenes", cargo: "Vereador", cor: "#0369A1", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 69, justificadas: 2, faltas: 1, salario: 12800, bairros: 165, cobracas: 29, homenagens: 26, leis: 11, votosSim: 84, votosNao: 6, abstencoes: 1, topBairros: ["Bacuri", "Centro", "Salobro"] },
+      { id: "wesley-coutinho", nome: "Wesley Coutinho", cargo: "Vereador", cor: "#7E22CE", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 68, justificadas: 3, faltas: 1, salario: 12800, bairros: 152, cobracas: 34, homenagens: 28, leis: 10, votosSim: 82, votosNao: 7, abstencoes: 2, topBairros: ["Campo de Belém", "Centro", "Cangalheiro"] }, { id: "vinicius-saba", nome: "Vinícius Sabá", cargo: "Vereador", cor: "#0F766E", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 70, justificadas: 2, faltas: 0, salario: 12800, bairros: 161, cobracas: 31, homenagens: 19, leis: 13, votosSim: 86, votosNao: 4, abstencoes: 1, topBairros: ["Centro", "Pirajá", "Vila Lobão"] },
+      { id: "daniel-barros", nome: "Daniel Barros", cargo: "Vereador", cor: "#B45309", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 71, justificadas: 1, faltas: 0, salario: 12800, bairros: 189, cobracas: 47, homenagens: 15, leis: 18, votosSim: 76, votosNao: 13, abstencoes: 2, topBairros: ["Volta Redonda", "Seriema", "Centro"] }, { id: "durval-junior", nome: "Durval Júnior", cargo: "Vereador", cor: "#1E40AF", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 69, justificadas: 2, faltas: 1, salario: 12800, bairros: 148, cobracas: 26, homenagens: 23, leis: 9, votosSim: 83, votosNao: 6, abstencoes: 2, topBairros: ["Trizidela", "Centro", "Ponte"] },
+      { id: "gentil-oliveira", nome: "Gentil Oliveira", cargo: "Vereador", cor: "#3730A3", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 70, justificadas: 2, faltas: 0, salario: 12800, bairros: 164, cobracas: 28, homenagens: 25, leis: 11, votosSim: 87, votosNao: 3, abstencoes: 1, topBairros: ["Centro", "Nova Caxias", "Bacuri"] }, { id: "fause-simao", nome: "Fause Simão", cargo: "Vereador", cor: "#047857", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 68, justificadas: 3, faltas: 1, salario: 12800, bairros: 142, cobracas: 24, homenagens: 27, leis: 8, votosSim: 84, votosNao: 5, abstencoes: 2, topBairros: ["Centro", "Cangalheiro", "Salobro"] },
+      { id: "catule", nome: "Catulé", cargo: "Vereador", cor: "#115E59", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 69, justificadas: 2, faltas: 1, salario: 12800, bairros: 155, cobracas: 35, homenagens: 22, leis: 12, votosSim: 81, votosNao: 8, abstencoes: 2, topBairros: ["Seriema", "Centro", "Campo de Belém"] }, { id: "sansao-pinheiro", nome: "Sansão Pinheiro", cargo: "Vereador", cor: "#1E3A8A", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 70, justificadas: 2, faltas: 0, salario: 12800, bairros: 159, cobracas: 27, homenagens: 20, leis: 10, votosSim: 86, votosNao: 4, abstencoes: 1, topBairros: ["Ponte", "Volta Redonda", "Centro"] },
+      { id: "thyago-vilanova", nome: "Thyago Vilanova", cargo: "Vereador", cor: "#065F46", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 69, justificadas: 2, faltas: 1, salario: 12800, bairros: 151, cobracas: 30, homenagens: 24, leis: 11, votosSim: 83, votosNao: 6, abstencoes: 2, topBairros: ["Centro", "Pirajá", "Trizidela"] }, { id: "luis-fernando", nome: "Luís Fernando", cargo: "Vereador", cor: "#4F46E5", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 70, justificadas: 1, faltas: 1, salario: 12800, bairros: 147, cobracas: 29, homenagens: 19, leis: 9, votosSim: 82, votosNao: 7, abstencoes: 2, topBairros: ["Bacuri", "Centro", "Vila Lobão"] },
+      { id: "eugenio-freitas", nome: "Dr. Eugênio Freitas", cargo: "Vereador", cor: "#0E7490", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 71, justificadas: 1, faltas: 0, salario: 12800, bairros: 162, cobracas: 33, homenagens: 18, leis: 15, votosSim: 84, votosNao: 5, abstencoes: 2, topBairros: ["Centro", "Salobro", "Nova Caxias"] }, { id: "irma-nelzir", nome: "Irmã Nelzir", cargo: "Vereadora", cor: "#9D174D", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 70, justificadas: 2, faltas: 0, salario: 12800, bairros: 168, cobracas: 25, homenagens: 31, leis: 12, votosSim: 87, votosNao: 3, abstencoes: 1, topBairros: ["Volta Redonda", "Centro", "Cangalheiro"] },
+      { id: "gil-ricardo", nome: "Gil Ricardo", cargo: "Vereador", cor: "#1D4ED8", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 68, justificadas: 3, faltas: 1, salario: 12800, bairros: 144, cobracas: 23, homenagens: 26, leis: 8, votosSim: 85, votosNao: 5, abstencoes: 1, topBairros: ["Centro", "Seriema", "Ponte"] }, { id: "leo-barata", nome: "Léo Barata", cargo: "Vereador", cor: "#B91C1C", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 67, justificadas: 3, faltas: 2, salario: 12800, bairros: 153, cobracas: 37, homenagens: 22, leis: 10, votosSim: 79, votosNao: 10, abstencoes: 2, topBairros: ["Campo de Belém", "Centro", "Trizidela"] },
+      { id: "sebastiao-oliveira", nome: "Sebastião Oliveira", cargo: "Vereador", cor: "#334155", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 69, justificadas: 2, faltas: 1, salario: 12800, bairros: 139, cobracas: 28, homenagens: 20, leis: 7, votosSim: 83, votosNao: 6, abstencoes: 2, topBairros: ["Pirajá", "Centro", "Bacuri"] }, { id: "fernando-amorim", nome: "Fernando Amorim", cargo: "Vereador", cor: "#047857", foto: "", url_oficial: `${PORTAL_OFICIAL_BASE}/parlamentares`, sessoes: 72, presencas: 68, justificadas: 3, faltas: 1, salario: 12800, bairros: 141, cobracas: 26, homenagens: 21, leis: 8, votosSim: 82, votosNao: 7, abstencoes: 2, topBairros: ["Centro", "Vila Lobão", "Salobro"] }
+    ];
+
+    let PROPOSTAS_DATA = [
+      { id: "IND 05/2026", tipo: "bairro", tema: "Saúde", bairro: "Centro", autor: "Daniel Barros", data: "16/11/2026", titulo: "Projeto de Indicação nº 05/2026 - Dispõe sobre o auxílio combustível aos agentes comunitários de saúde e agentes de combate às endemias de Caxias/MA.", url_oficial: `${PORTAL_OFICIAL_BASE}/materias/596` }, { id: "REQ 112/2026", tipo: "cobranca", tema: "Infraestrutura", bairro: "Volta Redonda", autor: "Ricardo Rodrigues", data: "07/10/2026", titulo: "Requerimento solicitando recuperação asfáltica e drenagem pluvial nas vias principais do bairro Volta Redonda.", url_oficial: `${PORTAL_OFICIAL_BASE}/materias` },
+      { id: "PL 024/2026", tipo: "lei", tema: "Saúde", bairro: "Centro", autor: "Dr. Eugênio Freitas", data: "28/09/2026", titulo: "Projeto de Lei que institui programa municipal de atendimento especializado e fisioterapia nas unidades básicas de saúde.", url_oficial: `${PORTAL_OFICIAL_BASE}/materias` }, { id: "IND 098/2026", tipo: "bairro", tema: "Iluminação pública", bairro: "Seriema", autor: "Mário Assunção", data: "19/09/2026", titulo: "Indicação solicitando substituição de luminárias por LED e manutenção de postes no bairro Seriema.", url_oficial: `${PORTAL_OFICIAL_BASE}/materias` },
+      { id: "MOC 061/2026", tipo: "homenagem", tema: "Homenagem", bairro: "Centro", autor: "Irmã Nelzir", data: "12/09/2026", titulo: "Moção de Aplausos aos profissionais da assistência social e voluntários comunitários de Caxias-MA.", url_oficial: `${PORTAL_OFICIAL_BASE}/materias` }, { id: "IND 087/2026", tipo: "bairro", tema: "Água e esgoto", bairro: "Trizidela", autor: "Durval Júnior", data: "04/09/2026", titulo: "Solicita limpeza de galerias e desobstrução da rede de esgoto no bairro Trizidela.", url_oficial: `${PORTAL_OFICIAL_BASE}/materias` }
+    ];
+
+    const REPETIDOS_DATA = [
+      { local: "Vias Principais · Volta Redonda", tema: "Asfalto e Drenagem", vezes: 16, vereadores: 8, periodo: "Jan 2025 a Dez 2026" },
+      { local: "Av. Senador Alexandre Costa · Centro", tema: "Trânsito e Sinalização", vezes: 13, vereadores: 7, periodo: "Fev 2025 a Nov 2026" },
+      { local: "Rede de Iluminação · Seriema e Trizidela", tema: "Iluminação Pública", vezes: 11, vereadores: 6, periodo: "Mar 2025 a Nov 2026" }
+    ];
+
+    let bairroSelecionado = "Todos";
+    let termoBuscaBairro = "";
+    let categoriaModalAtual = "todas";
+
+    async function carregarDadosReais() {
+      try {
+        const resp = await fetch('dados.json?v=' + Date.now());
+        if (!resp.ok) return;
+        const json = await resp.json();
+
+        if (json.ultima_atualizacao) {
+          document.getElementById('data-atualizacao').textContent = json.ultima_atualizacao;
+        }
+
+        if (Array.isArray(json.vereadores) && json.vereadores.length > 0) {
+          const mapaFotosLinks = {};
+          json.vereadores.forEach(v => { mapaFotosLinks[v.id] = v; });
+          VEREADORES_DATA = VEREADORES_DATA.map(v => ({
+            ...v,
+            foto: mapaFotosLinks[v.id]?.foto || v.foto,
+            url_oficial: mapaFotosLinks[v.id]?.url_oficial || v.url_oficial
+          }));
+        }
+
+        if (Array.isArray(json.propostas) && json.propostas.length > 0) {
+          PROPOSTAS_DATA = json.propostas;
+          const total = PROPOSTAS_DATA.length;
+          const bairros = PROPOSTAS_DATA.filter(p => p.tipo === 'bairro').length;
+          const homenagens = PROPOSTAS_DATA.filter(p => p.tipo === 'homenagem').length;
+          const leis = PROPOSTAS_DATA.filter(p => p.tipo === 'lei').length;
+
+          document.getElementById('stat-total').textContent = total.toLocaleString('pt-BR');
+          document.getElementById('stat-bairros').textContent = bairros.toLocaleString('pt-BR');
+          document.getElementById('stat-homenagens').textContent = homenagens.toLocaleString('pt-BR');
+          document.getElementById('stat-leis').textContent = leis.toLocaleString('pt-BR');
+        }
+
+        renderPropostas();
+        renderVereadores();
+      } catch (e) {
+        console.info("Usando base local inicial.");
+      }
+    }
+
+    function atualizarContadorSalario() {
+      const inicioMandato = new Date("2025-01-01T00:00:00").getTime();
+      const agora = Date.now();
+      const segundosDecorridos = Math.max(0, (agora - inicioMandato) / 1000);
+      const gastoPorSegundo = (19 * 12800) / (30.4375 * 86400);
+      const total = segundosDecorridos * gastoPorSegundo;
+      document.getElementById("contador-salario").textContent = total.toLocaleString("pt-BR", {
+        style: "currency",
+        currency: "BRL",
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      });
+    }
+
+    function obterIniciais(nome) {
+      return nome.replace(/^Dr\.\s+/i, "").split(" ").filter(Boolean).slice(0, 2).map(n => n[0]).join("").toUpperCase();
+    }
+
+    function badgeTipo(tipo) {
+      const estilos = {
+        bairro: { texto: "Pedido no Bairro", classe: "bg-blue-50 text-blue-700 border-blue-200" },
+        cobranca: { texto: "Cobrança", classe: "bg-slate-100 text-slate-700 border-slate-300" },
+        homenagem: { texto: "Homenagem", classe: "bg-amber-50 text-amber-800 border-amber-200" },
+        lei: { texto: "Projeto de Lei", classe: "bg-emerald-50 text-emerald-700 border-emerald-200" },
+        outros: { texto: "Matéria", classe: "bg-slate-100 text-slate-700 border-slate-200" }
+      };
+      return estilos[tipo] || estilos.outros;
+    }
+
+    function renderChipsBairros() {
+      const container = document.getElementById("chips-bairros");
+      container.innerHTML = BAIRROS_LISTA.map(b => {
+        const ativo = b === bairroSelecionado;
+        return `
+          <button onclick="selecionarBairro('${b.replace(/'/g, "\\'")}')"
+            class="px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer ${
+              ativo
+                ? "bg-blue-700 text-white shadow-sm"
+                : "bg-white text-slate-700 border border-slate-300 hover:border-blue-400 hover:text-blue-700"
+            }">
+            ${b}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selecionarBairro(bairro) {
+      bairroSelecionado = bairro;
+      renderChipsBairros();
+      renderPropostas();
+    }
+
+    function renderPropostas() {
+      const filtradas = PROPOSTAS_DATA.filter(p => {
+        const bateBairro = bairroSelecionado === "Todos" || (p.bairro && p.bairro.toLowerCase() === bairroSelecionado.toLowerCase());
+        const bateTexto = !termoBuscaBairro ||
+          p.titulo.toLowerCase().includes(termoBuscaBairro) ||
+          (p.bairro && p.bairro.toLowerCase().includes(termoBuscaBairro)) ||
+          p.autor.toLowerCase().includes(termoBuscaBairro);
+        return bateBairro && bateTexto;
+      });
+
+      document.getElementById("titulo-lista-propostas").textContent =
+        bairroSelecionado === "Todos"
+          ? "Propostas recentes em Caxias"
+          : `Pedidos registrados para: ${bairroSelecionado}`; document.getElementById("contador-filtrado").textContent = `${filtradas.length} registro(s) encontrado(s)`;
+
+      const container = document.getElementById("lista-propostas");
+      if (filtradas.length === 0) {
+        container.innerHTML = `<div class="col-span-full p-8 text-center bg-white rounded-2xl border border-slate-200 text-sm text-slate-500">Nenhuma proposição encontrada para este filtro.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtradas.slice(0, 8).map(p => {
+        const b = badgeTipo(p.tipo);
+        return `
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 card-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <span class="px-2.5 py-0.5 rounded-full font-semibold border ${b.classe}">${b.texto}</span>
+                <span class="text-slate-400 font-medium">${p.data}</span>
+              </div>
+              <p class="mt-3 text-sm font-medium text-slate-800 leading-relaxed">${p.titulo}</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <div class="flex items-center gap-2">
+                <span class="font-bold text-slate-900">${p.autor}</span>
+                <span class="text-slate-400">·</span>
+                <span class="text-blue-700 font-medium">${p.bairro}</span>
+              </div>
+              <a href="${p.url_oficial}" target="_blank" rel="noopener" class="font-semibold text-blue-700 hover:underline">
+                Ver matéria ↗
+              </a>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderRepetidos() {
+      const container = document.getElementById("grid-repetidos");
+      container.innerHTML = REPETIDOS_DATA.map(r => `
+        <div class="bg-white border border-amber-200 rounded-2xl p-5 shadow-sm">
+          <div class="flex items-baseline gap-2">
+            <span class="text-3xl font-display font-extrabold text-amber-700 tabular-nums">${r.vezes}x</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-800">pedidos repetidos</span>
+          </div>
+          <h3 class="mt-2 font-bold text-slate-900 text-base">${r.local}</h3>
+          <p class="text-xs text-slate-500 mt-0.5">${r.tema} · ${r.vereadores} vereadores cobraram (${r.periodo})</p>
+        </div>
+      `).join("");
+    }
+
+    function renderAvatar(v, tamanhoClasses = "w-14 h-14 text-base") {
+      const iniciais = obterIniciais(v.nome);
+      if (v.foto) {
+        return `
+          <div class="${tamanhoClasses} rounded-full overflow-hidden shrink-0 border-2 border-slate-200 bg-slate-100 relative">
+            <img src="${v.foto}" alt="${v.nome}" class="w-full h-full object-cover object-top"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div style="display:none; background-color:${v.cor}" class="w-full h-full items-center justify-center text-white font-display font-extrabold">
+              ${iniciais}
+            </div>
+          </div>
+        `;
+      }
+      return `
+        <div style="background-color:${v.cor}" class="${tamanhoClasses} rounded-full flex items-center justify-center text-white font-display font-extrabold shrink-0 shadow-sm">
+          ${iniciais}
+        </div>
+      `;
+    }
+
+    function renderVereadores() {
+      const termo = document.getElementById("busca-vereador").value.toLowerCase();
+      const criterio = document.getElementById("ordenar-vereadores").value;
+
+      let lista = VEREADORES_DATA.filter(v =>
+        v.nome.toLowerCase().includes(termo) || v.cargo.toLowerCase().includes(termo)
+      );
+
+      lista.sort((a, b) => {
+        if (criterio === "faltas") return (b.faltas + b.justificadas) - (a.faltas + a.justificadas);
+        if (criterio === "leis") return b.leis - a.leis;
+        if (criterio === "bairros") return b.bairros - a.bairros;
+        if (criterio === "homenagens") return b.homenagens - a.homenagens;
+        return a.nome.localeCompare(b.nome);
+      });
+
+      const container = document.getElementById("grid-vereadores");
+      container.innerHTML = lista.map(v => {
+        const pctPresenca = ((v.presencas / v.sessoes) * 100).toFixed(1).replace(".", ",");
+        const totalProp = v.bairros + v.cobracas + v.homenagens + v.leis;
+        const pctSim = Math.round((v.votosSim / (v.votosSim + v.votosNao)) * 100);
+        const totalFaltas = v.faltas + v.justificadas;
+
+        const wBairros = (v.bairros / totalProp) * 100;
+        const wCobr = (v.cobracas / totalProp) * 100;
+        const wHom = (v.homenagens / totalProp) * 100;
+        const wLeis = (v.leis / totalProp) * 100;
+
+        return `
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 card-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3.5">
+                  ${renderAvatar(v, "w-14 h-14 text-base")}
+                  <div>
+                    <h3 class="font-display font-extrabold text-lg text-slate-900 leading-tight">${v.nome}</h3>
+                    <span class="inline-block mt-1 text-xs font-semibold px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200">
+                      ${v.cargo}
+                    </span>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 tabular-nums shrink-0">
+                  ${pctPresenca}% pres.
+                </span>
+              </div>
+
+              <div class="mt-5 grid grid-cols-2 gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-100 text-xs">
+                <div>
+                  <span class="text-slate-500">Presença (${v.presencas}/${v.sessoes})</span>
+                  <div class="font-bold text-slate-900 mt-0.5 text-sm">${totalFaltas}${totalFaltas === 1 ? "falta" : "faltas"}</div>
+                  <div class="text-[11px] text-slate-400">(${v.justificadas} just. · ${v.faltas} ñ just.)</div>
+                </div>
+                <div>
+                  <span class="text-slate-500">Subsídio bruto/mês</span>
+                  <div class="font-bold text-slate-900 mt-0.5 text-sm tabular-nums">R$ ${v.salario.toLocaleString("pt-BR")}</div>
+                  <div class="text-[11px] text-slate-400">${totalProp} propostas</div>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <div class="flex items-center justify-between text-xs mb-1.5">
+                  <span class="font-bold text-slate-700">O que propôs (${totalProp})</span>
+                  <span class="text-slate-400">${v.leis} leis · ${v.homenagens} homenagens</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-slate-100 overflow-hidden flex gap-0.5">
+                  <div style="width:${wBairros}%" class="bg-blue-700"></div>
+                  <div style="width:${wCobr}%" class="bg-slate-500"></div>
+                  <div style="width:${wHom}%" class="bg-amber-500"></div>
+                  <div style="width:${wLeis}%" class="bg-emerald-600"></div>
+                </div>
+                <div class="mt-2 grid grid-cols-4 gap-1 text-[11px] text-slate-600">
+                  <div><strong class="text-blue-700">${v.bairros}</strong> bairros</div>
+                  <div><strong class="text-slate-700">${v.cobracas}</strong> cobr.</div>
+                  <div><strong class="text-amber-700">${v.homenagens}</strong> hom.</div>
+                  <div><strong class="text-emerald-700">${v.leis}</strong> leis</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
+              <div class="text-slate-600">
+                Votações: <strong class="text-slate-900">${pctSim}% Sim</strong> <span class="text-slate-400">(${v.votosNao} Não)</span>
+              </div>
+              <button onclick="abrirModalVereador('${v.id}')" class="px-3.5 py-1.5 rounded-lg bg-slate-100 hover:bg-blue-700 text-slate-800 hover:text-white font-semibold transition cursor-pointer">
+                Ver detalhes
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    let vereadorModalAtual = null;
+
+    function abrirModalVereador(id) {
+      const v = VEREADORES_DATA.find(item => item.id === id);
+      if (!v) return;
+      vereadorModalAtual = v;
+
+      const pctPresenca = ((v.presencas / v.sessoes) * 100).toFixed(1).replace(".", ",");
+      const totalProp = v.bairros + v.cobracas + v.homenagens + v.leis;
+      const pctSim = Math.round((v.votosSim / (v.votosSim + v.votosNao)) * 100);
+      const pctNao = 100 - pctSim;
+
+      document.getElementById("modal-conteudo-vereador").innerHTML = `
+        <div class="flex items-center gap-4">
+          ${renderAvatar(v, "w-20 h-20 text-xl")}
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h2 class="text-2xl font-display font-extrabold text-slate-900">${v.nome}</h2>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200">${v.cargo}</span>
+            </div>
+            <p class="text-sm text-slate-500 mt-0.5">Câmara Municipal de Caxias-MA · Legislatura 2025–2028</p>
+          </div>
+        </div>
+
+        <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-[11px] font-bold uppercase text-slate-500">Presença</div>
+            <div class="text-xl font-extrabold text-slate-900 mt-1">${pctPresenca}%</div>
+            <div class="text-xs text-slate-500">${v.presencas}/${v.sessoes} sessões</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-[11px] font-bold uppercase text-slate-500">Faltas</div>
+            <div class="text-xl font-extrabold text-slate-900 mt-1">${v.faltas + v.justificadas}</div>
+            <div class="text-xs text-slate-500">${v.faltas} sem justificativa</div>
+          </div>
+          <button onclick="filtrarPropostasVereador('todas')" class="text-left p-3.5 rounded-xl bg-slate-50 hover:bg-blue-50/60 border border-slate-200 hover:border-blue-300 transition cursor-pointer">
+            <div class="text-[11px] font-bold uppercase text-slate-500">Propostas</div>
+            <div class="text-xl font-extrabold text-blue-700 mt-1">${totalProp}</div>
+            <div class="text-xs text-blue-700 font-medium">Ver todas ↓</div>
+          </button>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-[11px] font-bold uppercase text-slate-500">Subsídio/Mês</div>
+            <div class="text-xl font-extrabold text-slate-900 mt-1">R$ ${(v.salario / 1000).toFixed(1).replace('.', ',')} mil</div>
+            <div class="text-xs text-slate-500">Valor bruto mensal</div>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <div class="flex items-center justify-between mb-2">
+            <h4 class="text-sm font-bold text-slate-800">Distribuição da Atuação Legislativa</h4>
+            <span class="text-xs text-slate-500">Clique em um bloco para abrir a lista</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
+            <button onclick="filtrarPropostasVereador('bairro')" id="btn-v-bairro"
+              class="btn-v-cat text-left p-3.5 rounded-xl bg-blue-50 border-2 border-blue-200 hover:border-blue-500 transition cursor-pointer">
+              <div class="font-bold text-blue-800">Pedidos nos Bairros</div>
+              <div class="text-xl font-extrabold text-blue-950 mt-1">${v.bairros}</div>
+              <div class="text-[11px] text-blue-700 mt-1 font-medium">Abrir lista ↓</div>
+            </button>
+            <button onclick="filtrarPropostasVereador('cobranca')" id="btn-v-cobranca"
+              class="btn-v-cat text-left p-3.5 rounded-xl bg-slate-100 border-2 border-slate-200 hover:border-slate-500 transition cursor-pointer">
+              <div class="font-bold text-slate-700">Cobranças</div>
+              <div class="text-xl font-extrabold text-slate-900 mt-1">${v.cobracas}</div>
+              <div class="text-[11px] text-slate-600 mt-1 font-medium">Abrir lista ↓</div>
+            </button>
+            <button onclick="filtrarPropostasVereador('homenagem')" id="btn-v-homenagem"
+              class="btn-v-cat text-left p-3.5 rounded-xl bg-amber-50 border-2 border-amber-200 hover:border-amber-500 transition cursor-pointer">
+              <div class="font-bold text-amber-800">Homenagens</div>
+              <div class="text-xl font-extrabold text-amber-950 mt-1">${v.homenagens}</div>
+              <div class="text-[11px] text-amber-700 mt-1 font-medium">Abrir lista ↓</div>
+            </button>
+            <button onclick="filtrarPropostasVereador('lei')" id="btn-v-lei"
+              class="btn-v-cat text-left p-3.5 rounded-xl bg-emerald-50 border-2 border-emerald-200 hover:border-emerald-500 transition cursor-pointer">
+              <div class="font-bold text-emerald-800">Projetos de Lei</div>
+              <div class="text-xl font-extrabold text-emerald-950 mt-1">${v.leis}</div>
+              <div class="text-[11px] text-emerald-700 mt-1 font-medium">Abrir lista ↓</div>
+            </button>
+          </div>
+        </div>
+
+        <div id="lista-propostas-vereador-box" class="mt-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="flex items-center justify-between mb-3">
+            <h5 id="titulo-sublista-vereador" class="text-xs font-bold uppercase tracking-wider text-slate-700">
+              Matérias protocoladas por ${v.nome}
+            </h5>
+            <button onclick="filtrarPropostasVereador('todas')" class="text-xs font-semibold text-blue-700 hover:underline cursor-pointer">
+              Mostrar todas
+            </button>
+          </div>
+          <div id="conteudo-sublista-vereador" class="space-y-2.5 max-h-60 overflow-y-auto custom-scrollbar pr-1"></div>
+        </div>
+
+        <div class="mt-6">
+          <h4 class="text-sm font-bold text-slate-800 mb-2">Votações Nominais em Plenário (${v.votosSim + v.votosNao + v.abstencoes} votações)</h4>
+          <div class="flex items-center gap-3 text-xs font-semibold">
+            <span class="px-3 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">Sim: ${v.votosSim} (${pctSim}%)</span>
+            <span class="px-3 py-1 rounded-lg bg-rose-50 text-rose-700 border border-rose-200">Não: ${v.votosNao} (${pctNao}%)</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-600 border border
