@@ -1,0 +1,214 @@
+{
+  "ultima_atualizacao": "15/12/2026 às 19:12",
+  "fonte": "https://cmcaxias.ma.gov.br",
+  "vereadores": [
+    {
+      "id": "ricardo-rodrigues",
+      "nome": "Ricardo Rodrigues",
+      "cargo": "Presidente da Câmara",
+      "aliases": [
+        "RICARDO RODRIGUES"
+      ],
+      "foto": "fotos/ricardo-rodrigues.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/3"
+    },
+    {
+      "id": "mario-assuncao",
+      "nome": "Mário Assunção",
+      "cargo": "Vereador",
+      "aliases": [
+        "MÁRIO ASSUNÇÃO",
+        "MARIO ASSUNCAO"
+      ],
+      "foto": "fotos/mario-assuncao.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/4"
+    },
+    {
+      "id": "ximenes",
+      "nome": "Ximenes",
+      "cargo": "Vereador",
+      "aliases": [
+        "XIMENES"
+      ],
+      "foto": "fotos/ximenes.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/8"
+    },
+    {
+      "id": "wesley-coutinho",
+      "nome": "Wesley Coutinho",
+      "cargo": "Vereador",
+      "aliases": [
+        "WESLEY COUTINHO",
+        "JOSE WESLEY"
+      ],
+      "foto": "fotos/wesley-coutinho.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/14"
+    },
+    {
+      "id": "vinicius-saba",
+      "nome": "Vinícius Sabá",
+      "cargo": "Vereador",
+      "aliases": [
+        "VINÍCIUS SABÁ",
+        "VINICIUS SABA"
+      ],
+      "foto": "",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares"
+    },
+    {
+      "id": "daniel-barros",
+      "nome": "Daniel Barros",
+      "cargo": "Vereador",
+      "aliases": [
+        "DANIEL BARROS",
+        "DANIEL PEREIRA BARROS"
+      ],
+      "foto": "fotos/daniel-barros.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/9"
+    },
+    {
+      "id": "durval-junior",
+      "nome": "Durval Júnior",
+      "cargo": "Vereador",
+      "aliases": [
+        "DURVAL JÚNIOR",
+        "DURVAL JUNIOR"
+      ],
+      "foto": "fotos/durval-junior.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/5"
+    },
+    {
+      "id": "gentil-oliveira",
+      "nome": "Gentil Oliveira",
+      "cargo": "Vereador",
+      "aliases": [
+        "GENTIL OLIVEIRA"
+      ],
+      "foto": "fotos/gentil-oliveira.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/6"
+    },
+    {
+      "id": "fause-simao",
+      "nome": "Fause Simão",
+      "cargo": "Vereador",
+      "aliases": [
+        "FAUSE SIMÃO",
+        "FAUSE SIMAO"
+      ],
+      "foto": "",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares"
+    },
+    {
+      "id": "catule",
+      "nome": "Catulé",
+      "cargo": "Vereador",
+      "aliases": [
+        "CATULÉ",
+        "CATULE"
+      ],
+      "foto": "fotos/catule.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/7"
+    },
+    {
+      "id": "sansao-pinheiro",
+      "nome": "Sansão Pinheiro",
+      "cargo": "Vereador",
+      "aliases": [
+        "SANSÃO PINHEIRO",
+        "SANSAO PINHEIRO"
+      ],
+      "foto": "fotos/sansao-pinheiro.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/18"
+    },
+    {
+      "id": "thyago-vilanova",
+      "nome": "Thyago Vilanova",
+      "cargo": "Vereador",
+      "aliases": [
+        "THYAGO VILANOVA"
+      ],
+      "foto": "fotos/thyago-vilanova.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/20"
+    },
+    {
+      "id": "luis-fernando",
+      "nome": "Luís Fernando",
+      "cargo": "Vereador",
+      "aliases": [
+        "LUÍS FERNANDO",
+        "LUIS FERNANDO"
+      ],
+      "foto": "fotos/luis-fernando.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/15"
+    },
+    {
+      "id": "eugenio-freitas",
+      "nome": "Dr. Eugênio Freitas",
+      "cargo": "Vereador",
+      "aliases": [
+        "EUGÊNIO FREITAS",
+        "EUGENIO FREITAS"
+      ],
+      "foto": "fotos/eugenio-freitas.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/11"
+    },
+    {
+      "id": "irma-nelzir",
+      "nome": "Irmã Nelzir",
+      "cargo": "Vereadora",
+      "aliases": [
+        "IRMÃ NELZIR",
+        "IRMA NELZIR",
+        "NELZIR OLIVEIRA"
+      ],
+      "foto": "fotos/irma-nelzir.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/16"
+    },
+    {
+      "id": "gil-ricardo",
+      "nome": "Gil Ricardo",
+      "cargo": "Vereador",
+      "aliases": [
+        "GIL RICARDO"
+      ],
+      "foto": "fotos/gil-ricardo.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/13"
+    },
+    {
+      "id": "leo-barata",
+      "nome": "Léo Barata",
+      "cargo": "Vereador",
+      "aliases": [
+        "LÉO BARATA",
+        "LEO BARATA",
+        "SANDRO LEONARDO"
+      ],
+      "foto": "fotos/leo-barata.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/17"
+    },
+    {
+      "id": "sebastiao-oliveira",
+      "nome": "Sebastião Oliveira",
+      "cargo": "Vereador",
+      "aliases": [
+        "SEBASTIÃO OLIVEIRA",
+        "SEBASTIAO OLIVEIRA"
+      ],
+      "foto": "fotos/sebastiao-oliveira.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/19"
+    },
+    {
+      "id": "fernando-amorim",
+      "nome": "Fernando Amorim",
+      "cargo": "Vereador",
+      "aliases": [
+        "FERNANDO AMORIM",
+        "EDIVAL DO BREJINHO"
+      ],
+      "foto": "fotos/fernando-amorim.jpg",
+      "url_oficial": "https://cmcaxias.ma.gov.br/parlamentares/12"
+    }
+  ],
+  "total_propostas": 0,
+  "propostas": []
+}
